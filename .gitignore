@@ -36,3 +36,5 @@ kaggle.json
 # --- OS Specifics ---
 .DS_Store
 Thumbs.db
+
+*.md
