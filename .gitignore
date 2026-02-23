@@ -1,0 +1,38 @@
+# --- Project Specifics ---
+# Data & Datasets
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# Model Checkpoints & Weights
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+sla_student_model.pth
+student_ep*.pth
+
+# Results & Logs
+results/
+*.png
+*.jpg
+*.jpeg
+logs/
+__pycache__/
+.ipynb_checkpoints/
+
+# --- Environment & Config ---
+# Virtual Environment
+venv/
+env/
+.env
+
+# Kaggle API
+.kaggle/
+kaggle.json
+
+# --- OS Specifics ---
+.DS_Store
+Thumbs.db
